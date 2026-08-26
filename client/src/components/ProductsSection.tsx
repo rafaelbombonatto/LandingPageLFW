@@ -1,6 +1,7 @@
 import { Card } from "@/components/ui/card";
 import { Button } from "@/components/ui/button";
 import { ChevronLeft, ChevronRight, FileText } from "lucide-react";
+import nutritionalCatalog from "@assets/Catálogo_de_pratos_2025_compressed_1787769091867.pdf";
 import { useRef, useState } from "react";
 
 import caseirinhoFrango from "@assets/generated_images/caseirinho_de_frango_dish.png";
@@ -125,9 +126,7 @@ export default function ProductsSection() {
           <Button
             variant="outline"
             className="gap-2"
-            onClick={() =>
-              console.log("Open nutritional catalog PDF")
-            }
+            onClick={() => window.open(nutritionalCatalog, "_blank")}
             data-testid="button-catalogo"
           >
             <FileText className="h-4 w-4" />

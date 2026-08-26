@@ -20,7 +20,12 @@ export default function HeroSection() {
     );
   };
 
-  
+  const handleTrendSuperApp = () => {
+    window.open(
+      "https://www.trendsuperapp.com.br/loja/campinas-sp-light-food-way-campinas-parque-brasilia-b5d540",
+      "_blank"
+    );
+  };
 
   return (
     <section className="relative min-h-[600px] md:min-h-[700px] flex items-center overflow-hidden">
@@ -74,6 +79,15 @@ export default function HeroSection() {
             >
               Pedir na 99 Food
             </Button>
+              <Button
+                size="lg"
+                variant="outline"
+                onClick={handleTrendSuperApp}
+                className="rounded-full border-white/30 bg-white/10 px-8 text-base font-semibold text-white backdrop-blur-sm hover:bg-white/20 hover:text-white"
+                data-testid="button-hero-trend-superapp"
+              >
+                Pedir na Trend SuperApp
+              </Button>
           </div>
         </div>
       </div>

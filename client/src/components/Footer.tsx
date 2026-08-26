@@ -124,6 +124,17 @@ export default function Footer() {
                   99 Food
                 </a>
               </li>
+              <li>
+                <a
+                  href="https://www.trendsuperapp.com.br/loja/campinas-sp-light-food-way-campinas-parque-brasilia-b5d540"
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  className="text-muted-foreground transition-colors hover:text-foreground"
+                  data-testid="link-footer-trend-superapp"
+                >
+                  Trend SuperApp
+                </a>
+              </li>
             </ul>
           </div>
         </div>
