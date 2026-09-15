@@ -35,7 +35,7 @@ export default function Footer() {
                 <MessageCircle className="h-5 w-5" />
               </a>
               <a
-                href="https://www.instagram.com/lfwcampinas.pqbrasilia/"
+                href="https://www.instagram.com/lightfoodway.parquebrasiliacps/"
                 target="_blank"
                 rel="noopener noreferrer"
                 className="flex h-10 w-10 items-center justify-center rounded-full bg-muted text-muted-foreground transition-colors hover:bg-primary hover:text-primary-foreground"
@@ -93,13 +93,13 @@ export default function Footer() {
             <ul className="space-y-2">
               <li>
                 <a
-                  href="https://instadelivery.com.br/lfwcampinaspqbrasilia"
+                  href="https://pedido.zesto.menu/pt-BR/store/light-food-way-campinas-parque-brasilia/stjohmhuwlsrkjvcm"
                   target="_blank"
                   rel="noopener noreferrer"
                   className="text-muted-foreground transition-colors hover:text-foreground"
-                  data-testid="link-footer-instadelivery"
+                  data-testid="link-footer-zesto"
                 >
-                  InstaDelivery
+                  Zesto
                 </a>
               </li>
               <li>

@@ -2,8 +2,11 @@ import { Button } from "@/components/ui/button";
 import heroImage from "@assets/generated_images/hero_healthy_meal_prep_containers.png";
 
 export default function HeroSection() {
-  const handleInstaDelivery = () => {
-    window.open("https://instadelivery.com.br/lfwcampinaspqbrasilia", "_blank");
+  const handleZesto = () => {
+    window.open(
+      "https://pedido.zesto.menu/pt-BR/store/light-food-way-campinas-parque-brasilia/stjohmhuwlsrkjvcm",
+      "_blank"
+    );
   };
 
   const handleIfood = () => {
@@ -55,11 +58,11 @@ export default function HeroSection() {
           <div className="flex flex-col gap-4 sm:flex-row">
             <Button
               size="lg"
-              onClick={handleInstaDelivery}
+              onClick={handleZesto}
               className="rounded-full px-8 text-base font-semibold"
-              data-testid="button-hero-instadelivery"
+              data-testid="button-hero-zesto"
             >
-              Pedir pelo InstaDelivery
+              Pedir pelo Zesto
             </Button>
             <Button
               size="lg"

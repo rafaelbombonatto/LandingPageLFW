@@ -8,7 +8,7 @@ export default function ContactSection() {
   };
 
   const handleInstagram = () => {
-    window.open("https://www.instagram.com/lfwcampinas.pqbrasilia/", "_blank");
+    window.open("https://www.instagram.com/lightfoodway.parquebrasiliacps/", "_blank");
   };
 
   return (
@@ -54,7 +54,7 @@ export default function ContactSection() {
               Para novidades e promoções exclusivas
             </p>
             <p className="mb-6 font-medium text-foreground">
-              @lfwcampinas.pqbrasilia
+              @lightfoodway.parquebrasiliacps
             </p>
             <Button
               variant="outline"

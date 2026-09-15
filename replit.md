@@ -2,7 +2,7 @@
 
 ## Overview
 
-Light Food Way is a healthy meal delivery service landing page for a Brazilian food company based in Campinas, specifically serving the Parque Brasília neighborhood. The application showcases frozen meal boxes ("marmitas ultracongeladas") that are gluten-free, lactose-free, and preservative-free. The site is designed to drive conversions through delivery platforms (InstaDelivery and iFood) with a focus on visual appeal and trust-building through health benefits.
+Light Food Way is a healthy meal delivery service landing page for a Brazilian food company based in Campinas, specifically serving the Parque Brasília neighborhood. The application showcases frozen meal boxes ("marmitas ultracongeladas") that are gluten-free, lactose-free, and preservative-free. The site is designed to drive conversions through delivery platforms (Zesto and iFood) with a focus on visual appeal and trust-building through health benefits.
 
 This is a full-stack React application with Express backend, built using TypeScript and modern web technologies. The current implementation is primarily frontend-focused, serving as a marketing landing page with sections for products, differentials, ordering information, detox plans, payment methods, and contact information.
 
@@ -96,13 +96,13 @@ Single home page composed of modular sections:
 - zod for runtime type validation
 
 **Delivery Platform Integrations:**
-- InstaDelivery: External link to ordering platform (https://instadelivery.com.br/lfwcampinaspqbrasilia)
+- Zesto: External link to ordering platform (https://pedido.zesto.menu/pt-BR/store/light-food-way-campinas-parque-brasilia/stjohmhuwlsrkjvcm)
 - iFood: External link to restaurant page on iFood platform
 - No programmatic API integration - purely redirect-based
 
 **Communication Channels:**
 - WhatsApp Business: Direct link to wa.me with phone number (5519971503142)
-- Instagram: Social media link (@lfwcampinas.pqbrasilia)
+- Instagram: Social media link (@lightfoodway.parquebrasiliacps)
 - No email integration or contact form backend
 
 **Asset Management:**

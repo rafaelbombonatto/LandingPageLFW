@@ -60,7 +60,7 @@ Primary spacing: 4, 8, 12, 16, 20, 24
 - Left-aligned content overlay with semi-transparent blur background for text/buttons
 - Headline: "Marmitas Saudáveis Entregues na Sua Casa"
 - Subheadline: Mission statement about quality and convenience
-- Two prominent CTAs side-by-side: "Pedir pelo InstaDelivery" + "Pedir no 99 Food" + "Pedir no iFood"  
+- Two prominent CTAs side-by-side: "Pedir pelo Zesto" + "Pedir no 99 Food" + "Pedir no iFood"  
 - Height: min-h-[600px] md:min-h-[700px]
 
 ### 3. Products Showcase
@@ -81,9 +81,9 @@ Primary spacing: 4, 8, 12, 16, 20, 24
 - Clean card design with light backgrounds
 
 ### 5. How to Order Section
-**Layout:** Two-column comparison (InstaDelivery vs iFood vs 99Food)
+**Layout:** Two-column comparison (Zesto vs iFood vs 99Food)
 - Each column as prominent card with platform logo
-- **InstaDelivery card:**
+- **Zesto card:**
   - Horário: 9h-20h
   - Entrega própria
   - Frete por distância
@@ -120,7 +120,7 @@ Primary spacing: 4, 8, 12, 16, 20, 24
 ### 8. Contact/Social Section
 **Layout:** Two prominent cards side-by-side
 - WhatsApp card with icon and "Fale Conosco" CTA
-- Instagram card with handle @lfwcampinas.pqbrasilia and "Conhecer o Instagram" CTA
+- Instagram card with handle @lightfoodway.parquebrasiliacps and "Conhecer o Instagram" CTA
 
 ### 9. Footer
 - Logo, tagline
@@ -134,7 +134,7 @@ Primary spacing: 4, 8, 12, 16, 20, 24
 ## Component Specifications
 
 **Buttons:**
-- Primary (InstaDelivery): Full rounded (rounded-full), medium size (px-8 py-3), bold text
+- Primary (Zesto): Full rounded (rounded-full), medium size (px-8 py-3), bold text
 - Secondary (iFood): Outlined or ghost variant
 - Hover: Add subtle shadow and slight scale
 - All buttons with blur background when over images
@@ -161,7 +161,7 @@ Primary spacing: 4, 8, 12, 16, 20, 24
 
 1. **Hero Background:** Large, appetizing photo of Light Food Way meal (overhead shot of multiple colorful marmitas) - full-width, min 1920px
 2. **Product Images (8):** Each featured dish - square format, clean food photography
-3. **Platform Logos:** InstaDelivery and iFood official logos
+3. **Platform Logos:** Zesto and iFood official logos
 4. **Payment Icons:** Crédito, Débito, PIX, VR, Alelo, Pluxee
 5. **Detox Section:** Lifestyle image showing healthy meal prep or fresh ingredients
 6. **Social Media Icons:** WhatsApp and Instagram

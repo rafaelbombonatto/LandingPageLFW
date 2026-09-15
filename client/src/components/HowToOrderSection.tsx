@@ -12,8 +12,11 @@ import {
 } from "lucide-react";
 
 export default function HowToOrderSection() {
-  const handleInstaDelivery = () => {
-    window.open("https://instadelivery.com.br/lfwcampinaspqbrasilia", "_blank");
+  const handleZesto = () => {
+    window.open(
+      "https://pedido.zesto.menu/pt-BR/store/light-food-way-campinas-parque-brasilia/stjohmhuwlsrkjvcm",
+      "_blank"
+    );
   };
 
   const handleIfood = () => {
@@ -57,7 +60,7 @@ export default function HowToOrderSection() {
             </Badge>
             <div className="mb-6">
               <h3 className="mb-2 text-2xl font-bold text-foreground">
-                InstaDelivery
+                Zesto
               </h3>
               <p className="text-muted-foreground">
                 Entrega própria com mais benefícios
@@ -123,8 +126,8 @@ export default function HowToOrderSection() {
             <Button
               className="w-full rounded-full"
               size="lg"
-              onClick={handleInstaDelivery}
-              data-testid="button-order-instadelivery"
+              onClick={handleZesto}
+              data-testid="button-order-zesto"
             >
               Pedir com Desconto
             </Button>
