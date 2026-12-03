@@ -1,7 +1,6 @@
 import { Card } from "@/components/ui/card";
 import { Button } from "@/components/ui/button";
-import { ChevronLeft, ChevronRight, FileText } from "lucide-react";
-import nutritionalCatalog from "@assets/Catálogo_de_pratos_2025_compressed_1787769091867.pdf";
+import { ChevronLeft, ChevronRight, ExternalLink } from "lucide-react";
 import { useRef, useState } from "react";
 
 import caseirinhoFrango from "@assets/generated_images/caseirinho_de_frango_dish.png";
@@ -10,6 +9,10 @@ import moqueca from "@assets/generated_images/moqueca_fish_stew_dish.png";
 import nhoque from "@assets/generated_images/nhoque_mandioquinha_gnocchi.png";
 import carneDesfiada from "@assets/generated_images/carne_desfiada_shredded_beef.png";
 import fileFrango from "@assets/generated_images/chicken_cashew_crust_dish.png";
+import marmitasMenu from "@assets/MARMITAS_1796319407642.pdf";
+import salgadosMenu from "@assets/SALGADOS_1796319407642.pdf";
+import sucosMenu from "@assets/SUCOS_1796319407642.pdf";
+import docesMenu from "@assets/DOCES_1796319407641.pdf";
 
 // todo: remove mock functionality - replace with real product data from API
 const products = [
@@ -19,6 +22,13 @@ const products = [
   { id: 4, name: "Nhoque de Mandioquinha", image: nhoque },
   { id: 5, name: "Carne Desfiada", image: carneDesfiada },
   { id: 6, name: "Filé de Frango em Crosta de Castanha", image: fileFrango },
+];
+
+const menus = [
+  { name: "Marmitas", pdf: marmitasMenu, thumbnail: "/menus/marmitas.jpg" },
+  { name: "Salgados", pdf: salgadosMenu, thumbnail: "/menus/salgados.jpg" },
+  { name: "Sucos", pdf: sucosMenu, thumbnail: "/menus/sucos.jpg" },
+  { name: "Doces", pdf: docesMenu, thumbnail: "/menus/doces.jpg" },
 ];
 
 export default function ProductsSection() {
@@ -122,16 +132,49 @@ export default function ProductsSection() {
           </div>
         </div>
 
-        <div className="mt-8 text-center">
-          <Button
-            variant="outline"
-            className="gap-2"
-            onClick={() => window.open(nutritionalCatalog, "_blank")}
-            data-testid="button-catalogo"
-          >
-            <FileText className="h-4 w-4" />
-            Ver Catálogo Nutricional
-          </Button>
+        <div className="mt-16 border-t border-border pt-12">
+          <div className="mb-8 text-center">
+            <h3 className="mb-3 font-serif text-2xl font-bold text-foreground md:text-3xl">
+              Conheça nosso cardápio em detalhes
+            </h3>
+            <p className="mx-auto max-w-2xl text-muted-foreground">
+              Escolha uma categoria para abrir o cardápio completo em uma nova
+              página.
+            </p>
+          </div>
+
+          <div className="grid gap-5 sm:grid-cols-2 lg:grid-cols-4">
+            {menus.map((menu) => (
+              <a
+                key={menu.name}
+                href={menu.pdf}
+                target="_blank"
+                rel="noopener noreferrer"
+                className="group rounded-xl focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-ring focus-visible:ring-offset-2"
+                aria-label={`Abrir cardápio de ${menu.name} em uma nova página`}
+                data-testid={`card-menu-${menu.name.toLowerCase()}`}
+              >
+                <Card className="h-full overflow-hidden border-0 transition-shadow group-hover:shadow-xl">
+                  <div className="aspect-[4/5] overflow-hidden bg-muted">
+                    <img
+                      src={menu.thumbnail}
+                      alt={`Capa do cardápio de ${menu.name}`}
+                      className="h-full w-full object-cover transition-transform duration-300 group-hover:scale-105"
+                    />
+                  </div>
+                  <div className="flex items-center justify-between p-4">
+                    <h4 className="text-lg font-semibold text-foreground">
+                      {menu.name}
+                    </h4>
+                    <span className="flex items-center gap-1 text-sm font-medium text-primary">
+                      Abrir PDF
+                      <ExternalLink className="h-4 w-4" aria-hidden="true" />
+                    </span>
+                  </div>
+                </Card>
+              </a>
+            ))}
+          </div>
         </div>
       </div>
     </section>
