@@ -9,10 +9,6 @@ import moqueca from "@assets/generated_images/moqueca_fish_stew_dish.png";
 import nhoque from "@assets/generated_images/nhoque_mandioquinha_gnocchi.png";
 import carneDesfiada from "@assets/generated_images/carne_desfiada_shredded_beef.png";
 import fileFrango from "@assets/generated_images/chicken_cashew_crust_dish.png";
-import marmitasMenu from "@assets/MARMITAS_1796319407642.pdf";
-import salgadosMenu from "@assets/SALGADOS_1796319407642.pdf";
-import sucosMenu from "@assets/SUCOS_1796319407642.pdf";
-import docesMenu from "@assets/DOCES_1796319407641.pdf";
 
 // todo: remove mock functionality - replace with real product data from API
 const products = [
@@ -25,10 +21,10 @@ const products = [
 ];
 
 const menus = [
-  { name: "Marmitas", pdf: marmitasMenu, thumbnail: "/menus/marmitas.jpg" },
-  { name: "Salgados", pdf: salgadosMenu, thumbnail: "/menus/salgados.jpg" },
-  { name: "Sucos", pdf: sucosMenu, thumbnail: "/menus/sucos.jpg" },
-  { name: "Doces", pdf: docesMenu, thumbnail: "/menus/doces.jpg" },
+  { name: "Marmitas", pdf: "/api/menus/marmitas", thumbnail: "/menus/marmitas.jpg" },
+  { name: "Salgados", pdf: "/api/menus/salgados", thumbnail: "/menus/salgados.jpg" },
+  { name: "Sucos", pdf: "/api/menus/sucos", thumbnail: "/menus/sucos.jpg" },
+  { name: "Doces", pdf: "/api/menus/doces", thumbnail: "/menus/doces.jpg" },
 ];
 
 export default function ProductsSection() {
