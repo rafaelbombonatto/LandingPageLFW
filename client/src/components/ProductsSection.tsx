@@ -20,11 +20,13 @@ const products = [
   { id: 6, name: "Filé de Frango em Crosta de Castanha", image: fileFrango },
 ];
 
+const menuApiBaseUrl = import.meta.env.VITE_MENU_API_BASE_URL?.replace(/\/+$/, "") ?? "";
+
 const menus = [
-  { name: "Marmitas", pdf: "/api/menus/marmitas", thumbnail: "/menus/marmitas.jpg" },
-  { name: "Salgados", pdf: "/api/menus/salgados", thumbnail: "/menus/salgados.jpg" },
-  { name: "Sucos", pdf: "/api/menus/sucos", thumbnail: "/menus/sucos.jpg" },
-  { name: "Doces", pdf: "/api/menus/doces", thumbnail: "/menus/doces.jpg" },
+  { name: "Marmitas", pdf: `${menuApiBaseUrl}/api/menus/marmitas`, thumbnail: "/menus/marmitas.jpg" },
+  { name: "Salgados", pdf: `${menuApiBaseUrl}/api/menus/salgados`, thumbnail: "/menus/salgados.jpg" },
+  { name: "Sucos", pdf: `${menuApiBaseUrl}/api/menus/sucos`, thumbnail: "/menus/sucos.jpg" },
+  { name: "Doces", pdf: `${menuApiBaseUrl}/api/menus/doces`, thumbnail: "/menus/doces.jpg" },
 ];
 
 export default function ProductsSection() {
